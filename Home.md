@@ -1,4 +1,5 @@
 # **Welcome to the WouldBePDM wiki!**
+![WouldBePDM](https://github.com/robertobartola/WouldBePDM/blob/master/Me_logo.png) 
 ## **WouldBePDM. Questions**
 ### **What WouldBePDM is?**
 It is an embryo of an UltraLightPDM for CATIA.
