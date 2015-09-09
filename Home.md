@@ -3,13 +3,13 @@
 ## **WouldBePDM. Questions**
 ### **What WouldBePDM is?**
 It is an embryo of an UltraLightPDM for CATIA.
-### **Why WouldbePDM?**
+### **Why WouldBePDM?**
 I was looking for some tool to link CATIA with svn. I didn’t find any. With my collegues we wrote some macros.
 Now I found that I needed a form to control and a database to describe and group CAD files...
 I couldn’t find so I decided to write myself what I needed.
-So I decided to write it myself.
+This is WouldBePDM.
 ### **Why CATIA?**
-Because every path starts with a step. This is my first step
+Because every path starts with a step. This is my first step. I hope many CAD will follow CATIA.
 
 ## **Quick guide**
 ###*Requirements*
